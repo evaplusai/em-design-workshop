@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loading your game…</title>
+
+<!--
+  This file exists so that publishing works without any extra steps.
+
+  When you drag your project folder onto Netlify Drop, Netlify looks for a
+  file called index.html to use as the homepage. Without one it stops and
+  asks whether it should rename deadline-run.html for you.
+
+  This page IS that homepage. It sends anyone who opens it straight to the
+  game, so your published link works immediately and you are never asked to
+  rename anything.
+
+  You can ignore this file completely. Keep editing deadline-run.html — that
+  is still your game.
+-->
+<meta http-equiv="refresh" content="0; url=deadline-run.html">
+<link rel="canonical" href="deadline-run.html">
+<style>
+  body {
+    margin: 0; min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    background: #1E1B4B; color: #EAE9FF;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    text-align: center; padding: 24px;
+  }
+  .box { max-width: 420px; }
+  h1 { font-size: 22px; margin: 0 0 10px; font-weight: 700; }
+  p { margin: 0 0 18px; color: #B9B6E6; font-size: 15px; line-height: 1.55; }
+  a {
+    display: inline-block; padding: 12px 26px; border-radius: 8px;
+    background: #4F46E5; color: #fff; text-decoration: none; font-weight: 700;
+  }
+</style>
+</head>
+<body>
+  <div class="box">
+    <h1>Starting your game…</h1>
+    <p>If nothing happens in a second or two, use the button.</p>
+    <a href="deadline-run.html">Play the game</a>
+  </div>
+  <script>
+    // Belt and braces: the meta refresh above handles it, but this fires
+    // immediately if scripting is available.
+    location.replace('deadline-run.html');
+  </script>
+</body>
+</html>

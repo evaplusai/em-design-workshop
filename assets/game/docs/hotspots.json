@@ -1,0 +1,113 @@
+{
+  "doc-phish-email": {
+    "image": "assets/game/docs/doc-phish-email.png",
+    "hotspots": [
+      {
+        "id": "sender",
+        "x": 14.67,
+        "y": 22.87,
+        "w": 82.44,
+        "h": 4.1
+      },
+      {
+        "id": "urgency",
+        "x": 14.67,
+        "y": 37.54,
+        "w": 82.44,
+        "h": 4.1
+      },
+      {
+        "id": "creds",
+        "x": 2.89,
+        "y": 67.56,
+        "w": 94.22,
+        "h": 5.47
+      },
+      {
+        "id": "link",
+        "x": 2.89,
+        "y": 78.64,
+        "w": 22.16,
+        "h": 8.41
+      }
+    ]
+  },
+  "doc-phish-reply": {
+    "image": "assets/game/docs/doc-phish-reply.png",
+    "hotspots": [
+      {
+        "id": "password",
+        "x": 2.89,
+        "y": 57.47,
+        "w": 94.22,
+        "h": 6.74
+      },
+      {
+        "id": "attach",
+        "x": 2.89,
+        "y": 67.4,
+        "w": 94.22,
+        "h": 6.74
+      },
+      {
+        "id": "forward",
+        "x": 2.89,
+        "y": 77.32,
+        "w": 94.22,
+        "h": 6.74
+      }
+    ]
+  },
+  "doc-phish-text": {
+    "image": "assets/game/docs/doc-phish-text.png",
+    "hotspots": [
+      {
+        "id": "unknown",
+        "x": 2.89,
+        "y": 15.13,
+        "w": 69.72,
+        "h": 11.16
+      },
+      {
+        "id": "code",
+        "x": 2.89,
+        "y": 28.69,
+        "w": 69.72,
+        "h": 16.57
+      },
+      {
+        "id": "pressure",
+        "x": 2.89,
+        "y": 47.66,
+        "w": 69.72,
+        "h": 16.57
+      }
+    ]
+  },
+  "doc-hipaa-form": {
+    "image": "assets/game/docs/doc-hipaa-form.png",
+    "hotspots": [
+      {
+        "id": "name",
+        "x": 2.89,
+        "y": 33.73,
+        "w": 45.67,
+        "h": 5.34
+      },
+      {
+        "id": "dob",
+        "x": 51.44,
+        "y": 33.73,
+        "w": 45.67,
+        "h": 5.34
+      },
+      {
+        "id": "mrn",
+        "x": 51.44,
+        "y": 46.66,
+        "w": 45.67,
+        "h": 5.34
+      }
+    ]
+  }
+}

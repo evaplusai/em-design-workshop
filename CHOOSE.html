@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deadline Run - what you can change</title>
+<style>
+  :root {
+    --ink: #1E1B4B; --muted: #565476; --line: #E5E3F0;
+    --card: #ffffff; --page: #F7F6FC; --accent: #4F46E5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 40px 24px 80px; background: var(--page); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; }
+  h1 { font-size: 30px; margin: 0 0 6px; }
+  .lede { color: var(--muted); margin: 0 0 8px; font-size: 16px; }
+  .how {
+    background: #EEF0FF; border: 1px solid #D8DBFF; border-radius: 12px;
+    padding: 16px 18px; margin: 22px 0 36px; font-size: 15px;
+  }
+  .how code {
+    background: #fff; border: 1px solid var(--line); border-radius: 6px;
+    padding: 2px 7px; font-size: 14px;
+  }
+  h2 { font-size: 20px; margin: 40px 0 4px; }
+  h2 .n {
+    display: inline-block; width: 26px; height: 26px; line-height: 26px;
+    text-align: center; border-radius: 50%; background: var(--accent);
+    color: #fff; font-size: 14px; margin-right: 9px; vertical-align: 2px;
+  }
+  .sub { color: var(--muted); margin: 0 0 18px; font-size: 15px; }
+  .grid { display: grid; gap: 16px; }
+  .chars { grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); }
+  .bgs { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 14px; text-align: center;
+  }
+  .sprite {
+    width: 128px; height: 128px; margin: 0 auto 8px;
+    image-rendering: pixelated;
+    background-repeat: no-repeat; background-position: 0 0;
+  }
+  .bgimg {
+    width: 100%; aspect-ratio: 1472 / 1050; object-fit: cover;
+    border-radius: 8px; border: 1px solid var(--line); display: block; margin-bottom: 10px;
+  }
+  .name { font-weight: 700; font-size: 15px; }
+  .desc { color: var(--muted); font-size: 13.5px; margin-top: 2px; }
+  .file {
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: 12.5px; color: var(--accent); margin-top: 6px; word-break: break-all;
+  }
+  .say {
+    background: #fff; border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0;
+    padding: 12px 16px; margin: 14px 0 0; font-size: 15px;
+  }
+  .say b { display: block; font-size: 12px; letter-spacing: .09em;
+           text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+  footer { margin-top: 54px; color: var(--muted); font-size: 14px;
+           border-top: 1px solid var(--line); padding-top: 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>What you can change</h1>
+  <p class="lede">Everything on this page is already in your project. Nothing to download.</p>
+
+  <div class="how">
+    <strong>How to use this page:</strong> find something you like, then tell Claude Code
+    the sentence underneath it. That's the whole process &mdash; you never edit a file yourself.
+    Afterwards, refresh your game tab and play it.
+  </div>
+
+  <h2><span class="n">1</span>Play as someone else</h2>
+  <p class="sub">Six characters. They all move and animate exactly the same.</p>
+  <div class="grid chars">
+    <div class="card">
+      <div class="sprite" style="background-image:url(assets/sprites/hero3.png)"></div>
+      <div class="name">Rachel</div>
+      <div class="file">hero3.png</div>
+    </div>
+    <div class="card">
+      <div class="sprite" style="background-image:url(assets/sprites/hero-man1.png)"></div>
+      <div class="name">Man 1</div>
+      <div class="file">hero-man1.png</div>
+    </div>
+    <div class="card">
+      <div class="sprite" style="background-image:url(assets/sprites/hero-man2.png)"></div>
+      <div class="name">Man 2</div>
+      <div class="file">hero-man2.png</div>
+    </div>
+    <div class="card">
+      <div class="sprite" style="background-image:url(assets/sprites/hero-woman1.png)"></div>
+      <div class="name">Woman 1</div>
+      <div class="file">hero-woman1.png</div>
+    </div>
+    <div class="card">
+      <div class="sprite" style="background-image:url(assets/sprites/hero-woman2.png)"></div>
+      <div class="name">Woman 2</div>
+      <div class="file">hero-woman2.png</div>
+    </div>
+    <div class="card">
+      <div class="sprite" style="background-image:url(assets/sprites/hero-woman3.png)"></div>
+      <div class="name">Woman 3</div>
+      <div class="file">hero-woman3.png</div>
+    </div>
+  </div>
+  <div class="say"><b>Say this</b>Make the player character hero-woman2.png</div>
+
+  <h2><span class="n">2</span>Change the room</h2>
+  <p class="sub">Five backdrops. The floor changes to match automatically.</p>
+  <div class="grid bgs">
+    <div class="card">
+      <img class="bgimg" src="assets/game/office/office-bg.png" alt="Sunset office">
+      <div class="name">Sunset office</div>
+      <div class="desc">The one it starts with. Warm, late afternoon.</div>
+      <div class="file">office-bg.png</div>
+    </div>
+    <div class="card">
+      <img class="bgimg" src="assets/game/office/office-bg-loft.png" alt="Brick loft">
+      <div class="name">Brick loft</div>
+      <div class="desc">Exposed brick and hanging lamps.</div>
+      <div class="file">office-bg-loft.png</div>
+    </div>
+    <div class="card">
+      <img class="bgimg" src="assets/game/office/office-bg-night.png" alt="City at night">
+      <div class="name">City at night</div>
+      <div class="desc">Floor-to-ceiling windows, city lights.</div>
+      <div class="file">office-bg-night.png</div>
+    </div>
+    <div class="card">
+      <img class="bgimg" src="assets/game/office/office-bg-day.png" alt="City in daylight">
+      <div class="name">City in daylight</div>
+      <div class="desc">Bright, blue sky, glass and steel.</div>
+      <div class="file">office-bg-day.png</div>
+    </div>
+    <div class="card">
+      <img class="bgimg" src="assets/game/office/office-bg-minimal.png" alt="Minimalist">
+      <div class="name">Minimalist</div>
+      <div class="desc">Pale, clean, almost no detail.</div>
+      <div class="file">office-bg-minimal.png</div>
+    </div>
+  </div>
+  <div class="say"><b>Say this</b>Use the brick loft background</div>
+
+  <h2><span class="n">3</span>Change what people say</h2>
+  <p class="sub">The dialogue is yours. Two ways to do it &mdash; pick whichever suits you.</p>
+  <div class="say"><b>Say this &mdash; if you want a different personality</b>
+    Rewrite Bob's lines so he sounds like someone from my office &mdash; more [formal / chaotic / cheerful / deadpan].
+  </div>
+  <div class="say"><b>Say this &mdash; if you'd rather write it yourself</b>
+    I want to write Bob's lines myself. Show me what he says now and I'll give you mine.
+  </div>
+
+  <footer>
+    Not sure what to try? Just ask Claude Code &mdash; <em>&ldquo;what would you change first?&rdquo;</em>
+  </footer>
+
+</div>
+</body>
+</html>
